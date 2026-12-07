@@ -50,3 +50,6 @@ reports/
 *.bak.*
 *.bak-*
 
+
+# editor and agent backup files
+*.bak_*

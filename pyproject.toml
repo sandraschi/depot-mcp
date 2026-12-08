@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "schip-mcp-depot"
 version = "0.1.0"
-description = "Centralized fleet file depot â€” tiered NVMe/spinner storage with LanceDB vector search and SQLite FTS5 sidecar"
+description = "Centralized fleet file depot - tiered NVMe/spinner storage with LanceDB vector search and SQLite FTS5 sidecar"
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
